@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="520" viewBox="0 0 1200 520"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Project Control system map</title>
+  <desc id="desc">Planning and work surfaces feed an Express and Prisma data core, which produces decisions, reports, knowledge and a bounded client view.</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5"
+            markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2F6FEB"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="520" rx="28" fill="#F4F1E8"/>
+  <rect x="0" y="0" width="1200" height="12" rx="6" fill="#14212B"/>
+
+  <g transform="translate(64 54)"
+     font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <text x="0" y="0" dominant-baseline="hanging"
+          fill="#2F6FEB" font-size="18" font-weight="750" letter-spacing="4">
+      PROJECT STATE → VERIFIED OUTCOME
+    </text>
+    <text x="0" y="42" dominant-baseline="hanging"
+          fill="#14212B" font-size="48" font-weight="760">
+      One operational thread from planning to evidence
+    </text>
+  </g>
+
+  <path d="M64 130H1136" stroke="#C8C1B3" stroke-width="2"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <g transform="translate(64 176)">
+      <text x="0" y="0" fill="#66727A" font-size="18" font-weight="750" letter-spacing="3">
+        PLAN
+      </text>
+      <rect y="30" width="270" height="202" rx="18" fill="#FFFFFF" stroke="#C8C1B3" stroke-width="2"/>
+      <circle cx="34" cy="72" r="10" fill="#2F6FEB"/>
+      <text x="58" y="80" fill="#14212B" font-size="24" font-weight="700">Stages</text>
+      <circle cx="34" cy="122" r="10" fill="#F3A712"/>
+      <text x="58" y="130" fill="#14212B" font-size="24" font-weight="700">Tasks</text>
+      <circle cx="34" cy="172" r="10" fill="#2FA36B"/>
+      <text x="58" y="180" fill="#14212B" font-size="24" font-weight="700">Client questions</text>
+    </g>
+
+    <g transform="translate(466 176)">
+      <text x="0" y="0" fill="#66727A" font-size="18" font-weight="750" letter-spacing="3">
+        OPERATE
+      </text>
+      <rect y="30" width="270" height="202" rx="18" fill="#14212B"/>
+      <text x="30" y="82" fill="#FFFFFF" font-size="27" font-weight="750">Express API</text>
+      <path d="M30 104H240" stroke="#50616D" stroke-width="2"/>
+      <text x="30" y="145" fill="#D7DFE4" font-size="23" font-weight="700">Prisma · PostgreSQL</text>
+      <text x="30" y="184" fill="#9FB0BA" font-size="19">Workspace-aware data core</text>
+    </g>
+
+    <g transform="translate(868 176)">
+      <text x="0" y="0" fill="#66727A" font-size="18" font-weight="750" letter-spacing="3">
+        PROVE
+      </text>
+      <rect y="30" width="268" height="202" rx="18" fill="#FFFFFF" stroke="#C8C1B3" stroke-width="2"/>
+      <text x="28" y="78" fill="#14212B" font-size="23" font-weight="700">Decisions</text>
+      <text x="28" y="122" fill="#14212B" font-size="23" font-weight="700">Reports + knowledge</text>
+      <text x="28" y="166" fill="#14212B" font-size="23" font-weight="700">Bounded client view</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#2F6FEB" stroke-width="4" marker-end="url(#arrow)">
+    <path d="M350 307H450"/>
+    <path d="M752 307H852"/>
+  </g>
+
+  <g transform="translate(466 430)"
+     font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+    <circle cx="0" cy="0" r="7" fill="#2FA36B"/>
+    <text x="20" y="6" fill="#52616A" font-size="19">
+      Evidence remains distinct from internal operational detail
+    </text>
+  </g>
+</svg>
